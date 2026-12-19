@@ -25,3 +25,19 @@ p {
     height: 12px;
   }
 }
+
+.owner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  padding: 20px 16px;
+}
+
+.owner-logo {
+  border-radius: 12px;
+}
+
+.owner-title {
+  margin-bottom: 0.75rem;
+}

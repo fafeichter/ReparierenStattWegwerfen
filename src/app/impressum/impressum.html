@@ -7,22 +7,24 @@
 <h1>Impressum</h1>
 
 <mat-card appearance="outlined">
-  <mat-card-header>
-    <mat-card-title>👤 Gewerbeinhaber</mat-card-title>
-  </mat-card-header>
-  <mat-card-content>
-    <p class="copy-btn">
-      <strong>Fabian Feichter</strong>
-      <button [cdkCopyToClipboard]="address()" class="btn-copy" mat-icon-button>
-        <mat-icon>content_copy</mat-icon>
-      </button>
-      <br>
-      Heinzelgasse 13/7<br>
-      9020 Klagenfurt<br>
-      Österreich
-    </p>
+  <mat-card-content class="owner">
+    <img alt="Logo Reparieren Statt Wegwerfen" class="owner-logo" height="150" ngSrc="/logo-bg-square.png"
+         width="150" />
+    <div class="owner-details">
+      <mat-card-title class="owner-title">👤 Gewerbeinhaber</mat-card-title>
+      <p class="copy-btn">
+        <strong>Fabian Feichter</strong>
+        <button [cdkCopyToClipboard]="address()" class="btn-copy" mat-icon-button>
+          <mat-icon>content_copy</mat-icon>
+        </button>
+        <br>
+        Heinzelgasse 13/7<br>
+        9020 Klagenfurt<br>
+        Österreich
+      </p>
 
-    <app-fabian-email-address/>
+      <app-fabian-email-address />
+    </div>
   </mat-card-content>
 </mat-card>
 

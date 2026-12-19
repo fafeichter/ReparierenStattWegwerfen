@@ -7,6 +7,7 @@ import { AnalyticsCategory } from '../config/analytics';
 import { MatIcon } from '@angular/material/icon';
 import { MatIconButton } from '@angular/material/button';
 import { CdkCopyToClipboard } from '@angular/cdk/clipboard';
+import { NgOptimizedImage } from '@angular/common';
 
 @Component({
   selector: 'app-impressum',
@@ -20,6 +21,7 @@ import { CdkCopyToClipboard } from '@angular/cdk/clipboard';
     MatIcon,
     CdkCopyToClipboard,
     MatIconButton,
+    NgOptimizedImage,
   ],
   templateUrl: './impressum.html',
   changeDetection: ChangeDetectionStrategy.Eager,

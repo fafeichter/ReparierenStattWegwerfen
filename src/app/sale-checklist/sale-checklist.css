@@ -8,7 +8,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  background-color: #3b5f9c;
+  background-color: var(--rsw-digital-violet);
   color: white;
   padding: 6px 14px 6px 10px;
   border-radius: 6px;
@@ -25,14 +25,14 @@
   }
 
   &:hover {
-    background-color: #2b4573;
+    background-color: var(--rsw-digital-violet-dark);
   }
 }
 
 .page-title {
   font-size: 2.5rem;
   font-weight: 700;
-  color: #222;
+  color: var(--rsw-digital-violet);
   margin-bottom: 1.5rem;
   letter-spacing: -0.5px;
 }
@@ -46,7 +46,7 @@
 
 .section-title {
   font-size: 1.1rem;
-  color: #666666;
+  color: var(--rsw-text-muted);
   font-weight: 500;
   margin-bottom: 1.25rem;
 }
@@ -60,7 +60,7 @@
   mat-checkbox {
     ::ng-deep .mdc-form-field {
       font-size: 1.05rem;
-      color: #111111;
+      color: var(--rsw-tech-black);
     }
   }
 }
@@ -75,7 +75,7 @@
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #103c7a;
+    color: var(--rsw-digital-violet);
     text-decoration: none;
     font-weight: 500;
     font-size: 1.05rem;
@@ -89,7 +89,7 @@
 
     &:hover {
       text-decoration: underline;
-      color: #0b2b5a;
+      color: var(--rsw-digital-violet-dark);
     }
   }
 }
@@ -102,13 +102,13 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #777777;
+  color: var(--rsw-text-muted);
   font-size: 0.95rem;
 
   mat-icon {
     font-size: 22px;
     width: 22px;
     height: 22px;
-    color: #888888;
+    color: var(--rsw-digital-violet);
   }
 }

@@ -33,13 +33,13 @@
     margin: 0 0 12px 0;
     font-size: 1.1rem;
     font-weight: 500;
-    color: #333;
+    color: var(--rsw-tech-black);
   }
 
   .subline {
     margin: 0;
     font-size: 0.95rem;
-    color: #555;
+    color: var(--rsw-text-muted);
     line-height: 1.4;
     text-align: justify;
   }
