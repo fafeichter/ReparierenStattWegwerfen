@@ -1,7 +1,7 @@
 .willhaben-banner {
   max-width: 900px;
   margin: 20px auto;
-  background: linear-gradient(to bottom, #f0f7f9, #e8f1f5);
+  background: #ece6f1;
   border-radius: 12px !important;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05) !important;
   padding: 16px 24px !important;
@@ -46,9 +46,9 @@
 }
 
 .open-profile-btn {
-  background-color: #48a2e2 !important;
+  background-color: var(--rsw-renewal-green) !important;
   height: unset;
-  color: white !important;
+  color: var(--rsw-tech-black) !important;
   padding: 8px 24px !important;
   font-weight: 500 !important;
   border-radius: 8px !important;
