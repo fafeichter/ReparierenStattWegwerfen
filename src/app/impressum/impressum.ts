@@ -8,6 +8,7 @@ import { MatIcon } from '@angular/material/icon';
 import { MatIconButton } from '@angular/material/button';
 import { CdkCopyToClipboard } from '@angular/cdk/clipboard';
 import { NgOptimizedImage } from '@angular/common';
+import { UidRevealDirective } from './uid-reveal.directive';
 
 @Component({
   selector: 'app-impressum',
@@ -22,6 +23,7 @@ import { NgOptimizedImage } from '@angular/common';
     CdkCopyToClipboard,
     MatIconButton,
     NgOptimizedImage,
+    UidRevealDirective,
   ],
   templateUrl: './impressum.html',
   changeDetection: ChangeDetectionStrategy.Eager,
@@ -32,6 +34,7 @@ export class Impressum {
   readonly AnalyticsCategory = AnalyticsCategory;
 
   encodedEmail = 'ZmFiaWFuQHJlcGFyaWVyZW4tc3RhdHQtd2Vnd2VyZmVuLmF0'; // Base64
+  encodedUid = 'QVRVODMwODcyNTk=';
 
   protected address() {
     return (

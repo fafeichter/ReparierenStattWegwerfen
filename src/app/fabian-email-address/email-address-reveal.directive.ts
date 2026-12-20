@@ -16,16 +16,19 @@ export class EmailAddressRevealDirective implements OnInit {
   @Input('appEmailReveal') encodedEmail = ''; // Base64-kodierte E-Mail Adresse
 
   constructor(
-    private el: ElementRef,
+    private el: ElementRef<HTMLElement>,
     private renderer: Renderer2,
     @Inject(PLATFORM_ID) private platformId: Object,
   ) {}
 
   ngOnInit() {
-    if (!isPlatformBrowser(this.platformId)) return; // SSR: nichts tun
+    if (!isPlatformBrowser(this.platformId)) {
+      return; // SSR: nichts tun
+    }
 
     let link = this.el.nativeElement;
     this.renderer.setProperty(link, 'textContent', 'E-Mail anzeigen');
+
     const unlisten = this.renderer.listen(link, 'click', (event: Event) => {
       event.preventDefault();
 
